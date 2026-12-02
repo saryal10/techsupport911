@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- TODO: 911 Tech Help and REPLACE_DOMAIN throughout -->
+  <title>911 Tech Help | Small Business IT Infrastructure & Custom Software</title>
+  <meta name="description" content="Enterprise-grade IT infrastructure setup, cloud migrations, and custom workflow software for growing small businesses in Southern Indiana, Louisville Metro, and nationwide." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://REPLACE_DOMAIN.com/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="911 Tech Help | IT Infrastructure & Custom Software" />
+  <meta property="og:description" content="Rock-solid office networks, cloud architecture, and custom business software built with security-first engineering." />
+  <meta property="og:url" content="https://REPLACE_DOMAIN.com/" />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS v4 -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-sky-600 selection:text-white">
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="sticky top-0 z-50 bg-slate-950/95 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Logo / Name -->
+        <a href="#" class="flex items-center gap-2.5 text-white font-semibold tracking-tight text-lg">
+          <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-sky-600 text-white font-mono text-sm font-bold">
+            &gt;_
+          </span>
+          <span>911 Tech Help</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300" aria-label="Main Navigation">
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#process" class="hover:text-white transition-colors">How It Works</a>
+          <a href="#about" class="hover:text-white transition-colors">Engineering Standards</a>
+          <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Primary CTA -->
+        <div class="hidden md:flex items-center gap-4">
+          <!-- TODO: REPLACE_BOOKING_URL with your Cal.com or Calendly link -->
+          <a href="https://cal.com/REPLACE_USERNAME/15min" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-sky-500 transition-colors">
+            Book Free Consultation
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"
+                class="md:hidden inline-flex items-center justify-center rounded-lg p-2 text-slate-400 hover:bg-slate-800 hover:text-white focus:outline-none">
+          <span class="sr-only">Open main menu</span>
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-2">
+      <a href="#services" class="block rounded-md px-3 py-2 text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Services</a>
+      <a href="#process" class="block rounded-md px-3 py-2 text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">How It Works</a>
+      <a href="#about" class="block rounded-md px-3 py-2 text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Engineering Standards</a>
+      <a href="#faq" class="block rounded-md px-3 py-2 text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">FAQ</a>
+      <div class="pt-2">
+        <a href="https://cal.com/REPLACE_USERNAME/15min" target="_blank" rel="noopener noreferrer"
+           class="block w-full text-center rounded-lg bg-sky-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-sky-500">
+          Book Free 15-Min Consultation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="relative bg-slate-950 text-white overflow-hidden border-b border-slate-800">
+      <!-- Subtle Technical Grid Background -->
+      <div class="absolute inset-0 bg-[linear-gradient(to_right,#1e293b_1px,transparent_1px),linear-gradient(to_bottom,#1e293b_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-40"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 rounded-full bg-slate-900 border border-slate-700 px-3.5 py-1.5 text-xs font-mono text-sky-400 mb-6">
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+            <span>ACCEPTING Q1 2027 CLIENT PROJECTS &bull; JEFFERSONVILLE / LOUISVILLE &amp; REMOTE</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12]">
+            Reliable IT Infrastructure &amp; Custom Software Built for Growing Businesses.
+          </h1>
+
+          <p class="mt-6 text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl">
+            From rock-solid office networks and cloud setups to custom software that eliminates repetitive manual work—we engineer the technical backbone your business depends on.
+          </p>
+
+          <div class="mt-9 flex flex-col sm:flex-row gap-4">
+            <a href="https://cal.com/REPLACE_USERNAME/15min" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center rounded-lg bg-sky-600 px-6 py-3.5 text-base font-semibold text-white shadow-lg shadow-sky-950/50 hover:bg-sky-500 transition-all">
+              Book a Free 15-Min Consultation
+            </a>
+            <a href="#services"
+               class="inline-flex items-center justify-center rounded-lg bg-slate-900 border border-slate-700 px-6 py-3.5 text-base font-semibold text-slate-200 hover:bg-slate-800 hover:text-white transition-all">
+              Explore Core Services
+            </a>
+          </div>
+
+          <!-- Key Operational Commitments -->
+          <div class="mt-12 pt-8 border-t border-slate-800/80 grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-wider text-sky-400">Transparent Pricing</p>
+              <p class="mt-1 text-slate-300">Fixed-scope project milestones with zero surprise hourly billing.</p>
+            </div>
+            <div>
+              <p class="font-mono text-xs uppercase tracking-wider text-sky-400">Security-First Design</p>
+              <p class="mt-1 text-slate-300">MFA, encrypted backups, and access controls built in from day one.</p>
+            </div>
+            <div>
+              <p class="font-mono text-xs uppercase tracking-wider text-sky-400">Full Ownership</p>
+              <p class="mt-1 text-slate-300">You own 100% of your code, cloud accounts, and documentation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CORE SERVICES ================= -->
+    <section id="services" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <p class="font-mono text-xs font-medium uppercase tracking-widest text-sky-600">Core Capabilities</p>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+          Practical technology that removes operational bottlenecks.
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-slate-600">
+          Whether you are setting up a new office, untangling legacy IT, or replacing manual spreadsheets with custom tools, every engagement is scoped to deliver measurable business value.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Service 1: Infrastructure -->
+        <article class="flex flex-col justify-between rounded-2xl bg-white p-8 border border-slate-200 shadow-sm hover:border-sky-300 transition-colors">
+          <div>
+            <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-sky-50 text-sky-600 border border-sky-100">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-slate-900">Office &amp; Cloud Infrastructure</h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Complete network and cloud foundations designed for reliability, speed, and clean employee onboarding.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Business Wi-Fi, VLAN segmentation &amp; firewall setup</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Microsoft 365 &amp; Google Workspace administration</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Server virtualization, NAS storage &amp; cloud migration</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Automated off-site backups &amp; disaster recovery</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8 pt-4 border-t border-slate-100">
+            <a href="#contact" class="text-sm font-semibold text-sky-600 hover:text-sky-700">
+              Request infrastructure scope &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Service 2: Custom Software -->
+        <article class="flex flex-col justify-between rounded-2xl bg-white p-8 border border-slate-200 shadow-sm hover:border-sky-300 transition-colors">
+          <div>
+            <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-sky-50 text-sky-600 border border-sky-100">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-slate-900">Custom Software &amp; Automation</h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Purpose-built web applications and system integrations tailored to how your business actually operates.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Internal operations dashboards &amp; inventory trackers</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Customer booking portals &amp; automated invoicing</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>API integrations connecting your CRM, ERP &amp; accounting</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Fast, modern business websites &amp; web platforms</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8 pt-4 border-t border-slate-100">
+            <a href="#contact" class="text-sm font-semibold text-sky-600 hover:text-sky-700">
+              Discuss a software build &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Service 3: Ongoing Reliability & Security Hygiene -->
+        <article class="flex flex-col justify-between rounded-2xl bg-white p-8 border border-slate-200 shadow-sm hover:border-sky-300 transition-colors">
+          <div>
+            <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-sky-50 text-sky-600 border border-sky-100">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-slate-900">Managed Support &amp; System Hardening</h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Proactive maintenance and foundational security controls so your systems stay healthy long after launch.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Multi-factor authentication (MFA) &amp; access policies</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Automated OS patching, endpoint protection &amp; monitoring</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Software maintenance retainers &amp; uptime monitoring</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-600 font-bold">&#10003;</span>
+                <span>Infrastructure health reviews &amp; IT documentation</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8 pt-4 border-t border-slate-100">
+            <a href="#contact" class="text-sm font-semibold text-sky-600 hover:text-sky-700">
+              View retainer options &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS (3-STEP PROCESS) ================= -->
+    <section id="process" class="py-20 bg-slate-900 text-white border-y border-slate-800">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="font-mono text-xs font-medium uppercase tracking-widest text-sky-400">Engagement Process</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight">
+            Predictable delivery without agency bloat.
+          </h2>
+          <p class="mt-4 text-slate-300 text-base sm:text-lg">
+            Every project follows a clear three-step engineering workflow so you always know what is being built, when it launches, and exactly what it costs.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="rounded-2xl bg-slate-950/70 border border-slate-800 p-7">
+            <span class="font-mono text-sm font-semibold text-sky-400">01 / DISCOVERY</span>
+            <h3 class="mt-3 text-xl font-bold">Architecture &amp; Workflow Review</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              We inspect your current network, software tools, and daily operational pain points to identify high-impact improvements rather than unnecessary hardware or licenses.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-slate-950/70 border border-slate-800 p-7">
+            <span class="font-mono text-sm font-semibold text-sky-400">02 / BLUEPRINT</span>
+            <h3 class="mt-3 text-xl font-bold">Fixed-Scope Proposal</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              You receive a plain-English Statement of Work detailing deliverables, timeline milestones, hardware/cloud costs, and flat-rate pricing before a single line of code or cable is run.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-slate-950/70 border border-slate-800 p-7">
+            <span class="font-mono text-sm font-semibold text-sky-400">03 / DEPLOYMENT</span>
+            <h3 class="mt-3 text-xl font-bold">Zero-Disruption Launch &amp; Handoff</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              We configure, test, and deploy around your business hours, hand over complete administrative credentials and system diagrams, and offer optional monthly maintenance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ENGINEERING CREDIBILITY & TECH STACK ================= -->
+    <section id="about" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <p class="font-mono text-xs font-medium uppercase tracking-widest text-sky-600">Engineering Background</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+            Enterprise infrastructure discipline, tailored for small business budgets.
+          </h2>
+          <p class="mt-5 text-base text-slate-600 leading-relaxed">
+            Small businesses shouldn’t have to choose between unreliable freelance work and overpriced corporate IT contracts. 911 Tech Help was founded to bring production-grade systems engineering, virtualization reliability, and modern full-stack software development directly to local and growing companies.
+          </p>
+          <p class="mt-4 text-base text-slate-600 leading-relaxed">
+            Backed by hands-on enterprise infrastructure operations experience, a Master’s degree in Cybersecurity, and ISC2 Certified in Cybersecurity (CC) credentials, every network and application we build is engineered for stability, maintainability, and defense-in-depth.
+          </p>
+
+          <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 gap-4 pt-6 border-t border-slate-200">
+            <div>
+              <p class="text-sm font-bold text-slate-900">Infrastructure &amp; SRE</p>
+              <p class="text-xs text-slate-500 mt-1">Virtualization, Linux/Windows Server, Cloud &amp; Networking</p>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-slate-900">Full-Stack Dev</p>
+              <p class="text-xs text-slate-500 mt-1">Python, Django, Next.js, JavaScript &amp; REST APIs</p>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-slate-900">Security Foundation</p>
+              <p class="text-xs text-slate-500 mt-1">M.S. Cybersecurity &amp; ISC2 Certified in Cybersecurity (CC)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Foot-in-the-Door Offer Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-slate-900 text-white p-8 sm:p-10 shadow-xl border border-slate-800">
+            <span class="inline-block rounded-md bg-sky-500/10 border border-sky-500/30 px-3 py-1 font-mono text-xs text-sky-400">
+              STARTER ENGAGEMENT
+            </span>
+            <h3 class="mt-4 text-2xl font-bold">Small Business Tech Health Check</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Not sure where to start? We conduct a comprehensive review of your office network, cloud accounts, backup reliability, and software workflows.
+            </p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-200">
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">&#10003;</span>
+                <span>Network, Wi-Fi &amp; cloud configuration review</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">&#10003;</span>
+                <span>Backup verification &amp; basic security gap check</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">&#10003;</span>
+                <span>Prioritized 90-day action roadmap</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">&#10003;</span>
+                <span><strong>100% of fee credited</strong> toward any follow-up project</span>
+              </li>
+            </ul>
+            <div class="mt-8">
+              <a href="https://cal.com/REPLACE_USERNAME/15min" target="_blank" rel="noopener noreferrer"
+                 class="block w-full text-center rounded-lg bg-sky-600 px-5 py-3 text-sm font-semibold text-white hover:bg-sky-500 transition-colors">
+                Schedule Intro Call &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Supported Technologies Bar -->
+      <div class="mt-16 pt-10 border-t border-slate-200">
+        <p class="text-center font-mono text-xs uppercase tracking-widest text-slate-400">
+          Platforms &amp; Technologies We Deploy &amp; Integrate
+        </p>
+        <div class="mt-6 flex flex-wrap justify-center gap-x-10 gap-y-4 text-sm font-semibold text-slate-500">
+          <span>Microsoft 365</span>
+          <span>Google Workspace</span>
+          <span>AWS &amp; Cloud Hosting</span>
+          <span>VMware &amp; Linux</span>
+          <span>Ubiquiti / UniFi</span>
+          <span>Next.js &amp; React</span>
+          <span>Python &amp; Django</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ SECTION ================= -->
+    <section id="faq" class="py-20 bg-white border-t border-slate-200">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <p class="font-mono text-xs font-medium uppercase tracking-widest text-sky-600">FAQ</p>
+          <h2 class="mt-2 text-3xl font-bold tracking-tight text-slate-900">Common Questions</h2>
+        </div>
+
+        <div class="mt-10 divide-y divide-slate-200 border-y border-slate-200">
+          <details class="group py-5" open>
+            <summary class="flex cursor-pointer items-center justify-between text-left font-semibold text-slate-900">
+              <span>Do you work with businesses outside Jeffersonville and Louisville?</span>
+              <span class="ml-4 text-sky-600 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Yes. We provide on-site infrastructure setup and cabling coordination throughout Southern Indiana and the Louisville Metro area, and we serve clients nationwide for custom software development, cloud administration, and remote IT consulting.
+            </p>
+          </details>
+
+          <details class="group py-5">
+            <summary class="flex cursor-pointer items-center justify-between text-left font-semibold text-slate-900">
+              <span>Who owns the custom software and cloud accounts you build?</span>
+              <span class="ml-4 text-sky-600 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              You do. All cloud subscriptions, domain names, code repositories, and hardware configurations are registered directly under your company’s ownership with full administrative documentation handed over upon completion.
+            </p>
+          </details>
+
+          <details class="group py-5">
+            <summary class="flex cursor-pointer items-center justify-between text-left font-semibold text-slate-900">
+              <span>How are projects priced?</span>
+              <span class="ml-4 text-sky-600 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Infrastructure setups and custom software builds are scoped with clear deliverables and fixed milestone pricing so you know your total investment upfront. After launch, you can choose an optional monthly support retainer or request updates as needed.
+            </p>
+          </details>
+
+          <details class="group py-5">
+            <summary class="flex cursor-pointer items-center justify-between text-left font-semibold text-slate-900">
+              <span>Are you insured for commercial on-site and software work?</span>
+              <span class="ml-4 text-sky-600 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Yes. We carry Commercial General Liability and Technology Errors &amp; Omissions (Tech E&amp;O) coverage, and we provide a Certificate of Insurance (COI) prior to starting any engagement.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="py-20 sm:py-24 bg-slate-50 border-t border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Left Info -->
+          <div class="lg:col-span-5">
+            <p class="font-mono text-xs font-medium uppercase tracking-widest text-sky-600">Start a Conversation</p>
+            <h2 class="mt-2 text-3xl font-bold tracking-tight text-slate-900">
+              Tell us what you’re building or fixing.
+            </h2>
+            <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Send a quick overview of your current setup or project goals, or book a 15-minute call directly on our calendar. No sales pressure—just a straightforward technical conversation.
+            </p>
+
+            <div class="mt-8 space-y-4 text-sm text-slate-700">
+              <div>
+                <p class="font-semibold text-slate-900">Service Area</p>
+                <p class="text-slate-600">Jeffersonville, IN &bull; Louisville Metro &bull; Remote Nationwide</p>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-900">Direct Email</p>
+                <!-- TODO: REPLACE_EMAIL -->
+                <a href="mailto:hello@REPLACE_DOMAIN.com" class="text-sky-600 hover:underline">hello@REPLACE_DOMAIN.com</a>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-900">Phone</p>
+                <!-- TODO: REPLACE_PHONE -->
+                <a href="tel:+15550199999" class="text-slate-600 hover:text-slate-900">(555) 019-9999</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Form -->
+          <div class="lg:col-span-7">
+            <!-- TODO: Replace action URL with your Web3Forms or Formspree endpoint -->
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST"
+                  class="rounded-2xl bg-white p-8 border border-slate-200 shadow-sm space-y-5">
+              <!-- TODO: Replace with your free Web3Forms Access Key (https://web3forms.com) -->
+              <input type="hidden" name="access_key" value="REPLACE_YOUR_WEB3FORMS_ACCESS_KEY" />
+              <input type="hidden" name="subject" value="New Website Inquiry - 911 Tech Help" />
+              <!-- Honeypot spam protection -->
+              <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="name" class="block text-sm font-medium text-slate-700">Your Name *</label>
+                  <input type="text" id="name" name="name" required placeholder="Jane Doe"
+                         class="mt-1.5 block w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-sky-600 focus:outline-none focus:ring-1 focus:ring-sky-600" />
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-medium text-slate-700">Work Email *</label>
+                  <input type="email" id="email" name="email" required placeholder="jane@company.com"
+                         class="mt-1.5 block w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-sky-600 focus:outline-none focus:ring-1 focus:ring-sky-600" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="company" class="block text-sm font-medium text-slate-700">Company Name</label>
+                  <input type="text" id="company" name="company" placeholder="Acme Logistics LLC"
+                         class="mt-1.5 block w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-sky-600 focus:outline-none focus:ring-1 focus:ring-sky-600" />
+                </div>
+                <div>
+                  <label for="service" class="block text-sm font-medium text-slate-700">Primary Need</label>
+                  <select id="service" name="service"
+                          class="mt-1.5 block w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-sky-600 focus:outline-none focus:ring-1 focus:ring-sky-600">
+                    <option value="Office & Cloud Infrastructure">Office &amp; Cloud Infrastructure</option>
+                    <option value="Custom Software / Workflow Automation">Custom Software / Workflow Automation</option>
+                    <option value="Small Business Tech Health Check">Small Business Tech Health Check</option>
+                    <option value="Ongoing IT / Software Support">Ongoing IT / Software Support</option>
+                    <option value="Other">Other / Not Sure Yet</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-medium text-slate-700">Project Details *</label>
+                <textarea id="message" name="message" rows="4" required
+                          placeholder="Briefly describe your current setup, team size, or what you'd like to improve..."
+                          class="mt-1.5 block w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-sky-600 focus:outline-none focus:ring-1 focus:ring-sky-600"></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn"
+                      class="w-full rounded-lg bg-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-sky-500 transition-colors cursor-pointer">
+                Send Inquiry
+              </button>
+
+              <p id="form-status" class="hidden text-center text-sm font-medium" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div class="flex items-center gap-2 text-white font-semibold">
+        <span class="font-mono text-sky-400">&gt;_</span>
+        <span>911 Tech Help</span>
+      </div>
+      <p>&copy; <span id="year">2027</span> 911 Tech Help LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ================= MINIMAL VANILLA JS ================= -->
+  <script>
+    // Dynamic copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile navigation toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      const isExpanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a nav link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Async Contact Form Submission (Web3Forms)
+    const form = document.getElementById('contact-form');
+    const statusText = document.getElementById('form-status');
+    const submitBtn = document.getElementById('submit-btn');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+      statusText.classList.add('hidden');
+
+      try {
+        const formData = new FormData(form);
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: formData
+        });
+        const data = await response.json();
+
+        statusText.classList.remove('hidden');
+        if (data.success) {
+          statusText.className = 'text-center text-sm font-medium text-emerald-600';
+          statusText.textContent = 'Thank you. Your inquiry has been received and we will respond within one business day.';
+          form.reset();
+        } else {
+          statusText.className = 'text-center text-sm font-medium text-red-600';
+          statusText.textContent = 'Unable to send message right now. Please email us directly.';
+        }
+      } catch (err) {
+        statusText.classList.remove('hidden');
+        statusText.className = 'text-center text-sm font-medium text-red-600';
+        statusText.textContent = 'Network error. Please email us directly.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Inquiry';
+      }
+    });
+  </script>
+</body>
+</html>
